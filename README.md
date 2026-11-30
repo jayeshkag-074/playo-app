@@ -1,5 +1,5 @@
 # playo-app!
-Author -jayesh kag
+!Author -jayesh kag
 this is a application for booking turf with random friends .
 
 
