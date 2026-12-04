@@ -106,7 +106,7 @@ spring.jpa.show-sql=true
 
 Set `DB_USERNAME` and `DB_PASSWORD` in your environment, or configure your local credentials securely. Adjust the database name and JPA settings to match your application.
 
-### 3. Run the Spring Boot Backend
+### 3. Run the Spring Boot Backend!
 
 Open a terminal:
 
