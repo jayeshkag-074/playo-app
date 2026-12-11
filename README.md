@@ -8,7 +8,7 @@ this is a application for booking turf with random friends !.
 
 !PlayHub is a sports venue booking application designed to help users discover sports facilities, explore available venues, and manage their bookings in one place.
 
-The platform aims to simplify sports venue discovery and booking through a user-friendly interface and a RESTful backend.
+The platform aims to simplify sports venue discovery and booking through a user-friendly interface and a RESTful backend!.
 
 ## ✨ Features!
 
