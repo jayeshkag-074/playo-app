@@ -17,7 +17,7 @@ The platform aims to simplify sports venue discovery and booking! through a user
 - 📅 Book sports venues and manage reservations
 - 👤 User registration and login
 - 🔐 Authentication and authorization
-- 🛠️ Manage venue details and bookings
+- 🛠️ Manage venue details and bookings!
 - 📱 Responsive user interface
 - 🔗 REST API integration between frontend and backend
 
