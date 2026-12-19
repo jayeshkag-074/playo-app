@@ -10,7 +10,7 @@ this is a application for booking turf with random friends !.
 
 The platform aims to simplify sports venue discovery and booking! through a user-friendly interface and a RESTful backend!.
 
-## ✨ Features!
+## ✨ Features!!
 
 - 🏟️ Browse and explore sports venues.!
 - 🔍 Search for venues by sport or location.
