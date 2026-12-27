@@ -1,53 +1,53 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------
-!!# playo-app!!!
-!Author -jayesh kag!!!
-this is a application for booking turf with random friends !!.
+# playo-app
+Author -jayesh kag
+this is a application for booking turf with random friends .
 
 
-# 🎾 PlayHub — Sports Venue Booking Platform!!!
+# 🎾 PlayHub — Sports Venue Booking Platform
 
 !!PlayHub is a sports venue booking application designed to help users discover sports facilities, explore available venues, and manage their bookings in one place.
 
-The platform aims to simplify sports venue discovery and booking! through a user-friendly interface and a RESTful backend!.
+The platform aims to simplify sports venue discovery and booking! through a user-friendly interface and a RESTful backend.
 
-## ✨ Features!!
+## ✨ Features
 
-- 🏟️ Browse and explore sports venues.!
+- 🏟️ Browse and explore sports venues
 - 🔍 Search for venues by sport or location.
-- 📅 Book sports venues and manage reservations!
+- 📅 Book sports venues and manage reservations
 - 👤 User registration and login
 - 🔐 Authentication and authorization
-- 🛠️ Manage venue details and bookings!
+- 🛠️ Manage venue details and bookings
 - 📱 Responsive user interface
 - 🔗 REST API integration between frontend and backend
 
 > Note: Update this feature list to match the features currently implemented in your application.
 
-## 🧰 Tech Stack!
+## 🧰 Tech Stack
 
-### Frontend!
+### Frontend
 - Angular
 - HTML5
 - CSS3
 - TypeScript
 
-### Backend!
+### Backend
 - Java
 - Spring Boot
 - Spring Web
 - Spring Data JPA
 - Spring Security (if configured)
 
-### Database!
+### Database
 - MySQL
 
-### Development Tools!
+### Development Tools
 - Git and GitHub
 - IntelliJ IDEA
 - Visual Studio Code
 - Postman
 
-## 🏗️ Project Structure!
+## 🏗️ Project Structure
 
 ```text
 playhub-app/
@@ -77,16 +77,16 @@ Install the following before running the project:
 - Maven (or use the Maven Wrapper if included)
 - Git
 
-## 🚀 Getting Started!
+## 🚀 Getting Started
 
-### 1. Clone the Repository!
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/jayeshkag-074/playhub-app.git
 cd playhub-app
 ```
 
-### 2. Configure the Database!
+### 2. Configure the Database
 
 Create a MySQL database:
 
