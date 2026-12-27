@@ -14,7 +14,7 @@ The platform aims to simplify sports venue discovery and booking! through a user
 
 - 🏟️ Browse and explore sports venues.!
 - 🔍 Search for venues by sport or location.
-- 📅 Book sports venues and manage reservations
+- 📅 Book sports venues and manage reservations!
 - 👤 User registration and login
 - 🔐 Authentication and authorization
 - 🛠️ Manage venue details and bookings!
